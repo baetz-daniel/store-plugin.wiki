@@ -1,1 +1,1 @@
-Welcome to the store-plugin wiki!
+Welcome to the store-plugin wiki! test
